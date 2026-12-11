@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://aftermath.pl/</loc><lastmod>2026-10-25</lastmod></url>
-  <url><loc>https://aftermath.pl/services/</loc><lastmod>2026-10-25</lastmod></url>
-  <url><loc>https://aftermath.pl/approach/</loc><lastmod>2026-10-25</lastmod></url>
-  <url><loc>https://aftermath.pl/track-record/</loc><lastmod>2026-10-25</lastmod></url>
-  <url><loc>https://aftermath.pl/news/</loc><lastmod>2026-10-25</lastmod></url>
-  <url><loc>https://aftermath.pl/contact/</loc><lastmod>2026-10-25</lastmod></url>
+  <url><loc>https://aftermath.pl/</loc></url>
+  <url><loc>https://aftermath.pl/services/</loc></url>
+  <url><loc>https://aftermath.pl/track-record/</loc></url>
+  <url><loc>https://aftermath.pl/coo-point-of-view/</loc></url>
+  <url><loc>https://aftermath.pl/contact/</loc></url>
+  <url><loc>https://aftermath.pl/coo-point-of-view/services-to-product-operating-model/</loc></url>
+  <url><loc>https://aftermath.pl/coo-point-of-view/lead-measures-kpi-system/</loc></url>
+  <url><loc>https://aftermath.pl/coo-point-of-view/interim-coo-first-90-days/</loc></url>
 </urlset>
