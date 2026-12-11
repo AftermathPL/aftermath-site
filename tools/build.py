@@ -237,13 +237,13 @@ def post_cards(pg, articles):
 
 LEDGER = [
     ('Ailleron · revenue', 'Ailleron · przychód', '<s>$0.5M</s> → <b>$100M</b>', 'Head of Delivery → co-CEO & COO', 'Od Head of Delivery do co-CEO i COO'),
-    ('Ailleron · people', 'Ailleron · ludzie', '<s>20</s> → <b>1,000+</b>', 'FinTech · banking on four continents', 'FinTech · bankowość na czterech kontynentach'),
+    ('Ailleron · people', 'Ailleron · ludzie', '<s>20</s> → <b>1,500</b>', 'FinTech · banking on four continents', 'FinTech · bankowość na czterech kontynentach'),
     ('WEBCON · ARR in 12 months', 'WEBCON · ARR w 12 miesięcy', '<s>$10M</s> → <b>$20M</b>', 'From services to a product company · NRR 140%', 'Z firmy usługowej w produktową · NRR 140%'),
     ('European entity', 'Europejski oddział', '<s>0</s> → <b>1</b>', 'InfoGlobalTech · market position in 12 months', 'InfoGlobalTech · pozycja rynkowa w 12 miesięcy'),
 ]
 
 STATS = [('20<sup>+</sup>', 'years of executive leadership', 'lat na stanowiskach zarządczych'),
-         ('1,000<sup>+</sup>', 'people in one organisation', 'osób w jednej organizacji'),
+         ('1,500', 'people in one organisation', 'osób w jednej organizacji'),
          ('12', 'M&amp;A transactions', 'transakcji M&amp;A'),
          ('100<sup>+</sup>', 'strategic projects for 50+ global companies', 'projektów strategicznych dla ponad 50 globalnych firm')]
 
@@ -353,13 +353,13 @@ def page_home(articles):
 <section id="lead" class="band">
   <div class="wrap">
     <div class="founder">
-      <figure class="portrait"><img src="{pg.asset("img/adam-bugaj-portrait.jpg")}" alt="Adam Bugaj" width="872" height="990" loading="lazy">
+      <figure class="portrait"><div class="ph"><img src="{pg.asset("img/adam-bugaj-portrait.png")}" alt="Adam Bugaj" width="654" height="592" loading="lazy"></div>
         <figcaption><b>Adam Bugaj</b><span>COO · co-CEO · Board Member</span></figcaption></figure>
       <div class="founder-body">
         <p class="eyebrow"><span class="num">03 — </span>{L("Who leads every engagement", "Kto prowadzi każde zlecenie")}</p>
         <h2>{L("Not a presentation. <b>Experience from the front line.</b>", "Nie prezentacja. <b>Doświadczenie z pierwszej linii.</b>")}</h2>
-        <p>{L("Every AFTERMATH engagement is led by Adam Bugaj, who has run technology organisations rather than advised them from the outside. At Ailleron he went from Head of Delivery to co-CEO and COO while the company grew from 20 people and $0.5M to 1,000+ people and $100M in revenue. As COO and Board Member at WEBCON he led the move from a family-run services firm to a product company: ARR doubled to $20M in 12 months.",
-              "Każde zlecenie AFTERMATH prowadzi Adam Bugaj, który kierował organizacjami technologicznymi, a nie tylko doradzał im z zewnątrz. W Ailleron przeszedł drogę od Head of Delivery do co-CEO i COO, gdy firma rosła z 20 osób i 0,5 mln USD do ponad 1 000 osób i 100 mln USD przychodu. Jako COO i członek zarządu WEBCON poprowadził przejście z rodzinnej firmy usługowej do firmy produktowej: ARR podwoił się do 20 mln USD w 12 miesięcy.")}</p>
+        <p>{L("Every AFTERMATH engagement is led by Adam Bugaj, who has run technology organisations rather than advised them from the outside. At Ailleron he went from Head of Delivery to co-CEO and COO while the company grew from 20 people and $0.5M to 1,500 people and $100M in revenue. As COO and Board Member at WEBCON he led the move from a family-run services firm to a product company: ARR doubled to $20M in 12 months.",
+              "Każde zlecenie AFTERMATH prowadzi Adam Bugaj, który kierował organizacjami technologicznymi, a nie tylko doradzał im z zewnątrz. W Ailleron przeszedł drogę od Head of Delivery do co-CEO i COO, gdy firma rosła z 20 osób i 0,5 mln USD do 1 500 osób i 100 mln USD przychodu. Jako COO i członek zarządu WEBCON poprowadził przejście z rodzinnej firmy usługowej do firmy produktowej: ARR podwoił się do 20 mln USD w 12 miesięcy.")}</p>
         <p>{L("Econometrics and IT by training, banking and an MBA on top: the model comes first. Organisations, though, are run on emotional intelligence and context — how people actually decide, and how the world around the business is shifting.",
               "Ekonometria i informatyka z wykształcenia, do tego bankowość i MBA: najpierw model. Organizacjami kieruje się jednak inteligencją emocjonalną i kontekstem — tym, jak ludzie naprawdę podejmują decyzje i jak zmienia się świat wokół biznesu.")}</p>
         <ul class="proofs">{plist}</ul>
@@ -488,7 +488,7 @@ def page_services():
 <section id="toolkit" class="band">
   <div class="wrap">
     {sec_head("03", "What we bring into the organisation", "Co wnosimy do organizacji", "A management system <b>that scales without heroes.</b>", "System zarządzania, <b>który skaluje się bez bohaterów.</b>",
-              "Tested at 50 people and at 1,000: how decisions, priorities, money and people flow.", "Sprawdzony przy 50 i przy 1 000 osobach: jak płyną decyzje, priorytety, pieniądze i ludzie.")}
+              "Tested at 50 people and at 1,500: how decisions, priorities, money and people flow.", "Sprawdzony przy 50 i przy 1 500 osobach: jak płyną decyzje, priorytety, pieniądze i ludzie.")}
     <div class="grid3">{tcards2}</div>
     <h3 style="font-size:22px;font-weight:500;margin:48px 0 20px">{L("The KPI framework: 6 areas, 50+ metrics, one page for the board", "System KPI: 6 obszarów, ponad 50 miar, jedna strona dla zarządu")}</h3>
     <div class="kpi">{kpis}</div>
@@ -508,39 +508,39 @@ def page_services():
 def page_record():
     pg = Page('track-record/')
     results = [('REVENUE', 'PRZYCHÓD', '$0.5M → $100M', 'Ailleron revenue while going from Head of Delivery to co-CEO and COO', 'Przychód Ailleron na drodze od Head of Delivery do co-CEO i COO'),
-               ('SCALE', 'SKALA', '20 → 1,000+', 'People at Ailleron: recruited, developed and retained', 'Osób w Ailleron: zrekrutowanych, rozwijanych i utrzymanych'),
+               ('SCALE', 'SKALA', '20 → 1,500', 'People at Ailleron: recruited, developed and retained', 'Osób w Ailleron: zrekrutowanych, rozwijanych i utrzymanych'),
                ('SCALE-UP', 'SCALEUP', '$10M → $20M', 'WEBCON ARR in 12 months, moving from revenue to ARR', 'ARR WEBCON w 12 miesięcy, przejście z przychodu na ARR'),
                ('RETENTION', 'UTRZYMANIE', 'NRR 140%', 'WEBCON: existing customers +40% year on year', 'WEBCON: obecni klienci +40% rok do roku'),
                ('M&amp;A', 'M&amp;A', '12', 'Transactions at Ailleron and InfoGlobalTech', 'Transakcji w Ailleron i InfoGlobalTech'),
                ('0 → 1', '0 → 1', '12 mo', 'New European entity built from scratch and positioned in its market', 'Nowy europejski oddział zbudowany od zera i osadzony na rynku')]
     rcards = ''.join(f'<article class="card"><span class="num">{L(a, b)}</span><span class="big-n">{N(c)}</span><p>{L(d, e)}</p></article>' for a, b, c, d, e in results)
-    tl = [('2025 — now', '2025 — obecnie', 'WEBCON S.A.', '200+', 'COO &amp; Board Member', 'COO i członek zarządu',
+    tl = [('2025 — now', '2025 — obecnie', 'WEBCON S.A.', '200+', 'From a services firm to a product company', 'Z firmy usługowej w firmę produktową', 'COO &amp; Board Member', 'COO i członek zarządu',
            'Business orchestration and automation software. From a family-run project and services firm to a product company: cultural transformation and an integrated operating model across product, technology, delivery, customer success and operations.',
            'Oprogramowanie do orkiestracji i automatyzacji procesów biznesowych. Z rodzinnej firmy projektowo-usługowej w firmę produktową: transformacja kulturowa i zintegrowany model operacyjny produktu, technologii, delivery, customer success i operacji.',
            ['$10M → $20M ARR', 'NRR 140%']),
-          ('2023 — 2025', '2023 — 2025', 'InfoGlobalTech Inc.', '500+', 'Board Member &amp; COO, European Zone · Global Board Advisor', 'Członek zarządu i COO, strefa europejska · Global Board Advisor',
+          ('2023 — 2025', '2023 — 2025', 'InfoGlobalTech Inc.', '500+', 'Launching an American company on the European market', 'Wprowadzenie amerykańskiej firmy na rynek europejski', 'Board Member &amp; COO, European Zone · Global Board Advisor', 'Członek zarządu i COO, strefa europejska · Global Board Advisor',
            'European branch built from scratch with a market position in 12 months; remote teams of 250+ people across Europe, India and the US.',
            'Europejski oddział zbudowany od zera z pozycją rynkową w 12 miesięcy; zdalne zespoły ponad 250 osób w Europie, Indiach i USA.',
            ['0 → 1 · 12 mo', '+40% engineering', 'M&amp;A']),
-          ('2014 — 2023', '2014 — 2023', 'Ailleron S.A.', '1,000+', 'Board Member · co-CEO · COO · EVP &amp; Managing Director', 'Członek zarządu · co-CEO · COO · EVP i Managing Director',
+          ('2014 — 2023', '2014 — 2023', 'Ailleron S.A.', '1,500', 'A corporate growth story: from 20 to 1,500 people', 'Historia wzrostu korporacji: od 20 do 1 500 osób', 'Board Member · co-CEO · COO · EVP &amp; Managing Director', 'Członek zarządu · co-CEO · COO · EVP i Managing Director',
            'From Head of Delivery to co-CEO. LiveBank and AI Banking deployed worldwide, full P&amp;L accountability, worldwide sales and product strategy.',
            'Od Head of Delivery do co-CEO. LiveBank i AI Banking wdrażane na świecie, pełna odpowiedzialność za P&amp;L, globalna strategia sprzedaży i produktu.',
-           ['$0.5M → $100M', '20 → 1,000+', 'M&amp;A', 'APAC · Gulf · US']),
-          ('2012 — 2014', '2012 — 2014', 'Software Mind S.A.', '500+', 'Head of Delivery &amp; Head of Engineering, FinTech (USA)', 'Head of Delivery i Head of Engineering, FinTech (USA)',
+           ['$0.5M → $100M', '20 → 1,500', 'M&amp;A', 'APAC · Gulf · US']),
+          ('2012 — 2014', '2012 — 2014', 'Software Mind S.A.', '500+', 'Banking products for global banks', 'Produkty bankowe dla globalnych banków', 'Head of Delivery &amp; Head of Engineering, FinTech (USA)', 'Head of Delivery i Head of Engineering, FinTech (USA)',
            'Banking products implemented at Citibank, Standard Chartered, Commerzbank and Emirates NBD; ISO 27001 certification programme.',
            'Produkty bankowe wdrożone w Citibanku, Standard Chartered, Commerzbanku i Emirates NBD; program certyfikacji ISO 27001.',
            ['ISO 27001']),
-          ('2006 — 2012', '2006 — 2012', 'Comarch S.A.', '10,000+', 'Head of Delivery · Program Manager · PMO', 'Head of Delivery · Program Manager · PMO',
+          ('2006 — 2012', '2006 — 2012', 'Comarch S.A.', '10,000+', 'Part of the transformation of Polish IT', 'Współtworzenie transformacji polskiego IT', 'Head of Delivery · Program Manager · PMO', 'Head of Delivery · Program Manager · PMO',
            'Early internet and mobile banking in Poland and Central and Eastern Europe: ING, BNP Paribas, Raiffeisen.',
            'Pierwsza bankowość internetowa i mobilna w Polsce oraz Europie Środkowo-Wschodniej: ING, BNP Paribas, Raiffeisen.',
            [])]
     items = []
-    for y1, y2, co, size, r1, r2, d1, d2, ch in tl:
+    for y1, y2, co, size, s1, s2, r1, r2, d1, d2, ch in tl:
         chips = ''.join(f'<span class="chip">{N(c)}</span>' for c in ch)
-        items.append(f'''<li class="tl"><span class="y">{L(y1, y2)}</span><div><h3>{co}</h3><p class="role">{L(r1, r2)}</p><p>{L(d1, d2)}</p>{f'<div class="chips">{chips}</div>' if chips else ''}</div><span class="size">{L(size + " people", size.replace(",", "\u00a0") + " osób")}</span></li>''')
+        items.append(f'''<li class="tl"><span class="y">{L(y1, y2)}</span><div><p class="co">{co}</p><h3>{L(s1, s2)}</h3><p class="role">{L(r1, r2)}</p><p>{L(d1, d2)}</p>{f'<div class="chips">{chips}</div>' if chips else ''}</div><span class="size">{L(size + " people", size.replace(",", "\u00a0") + " osób")}</span></li>''')
     ventures = [('Self-Learning Solution', '$0.5M → $4M ARR', 'Built from the ground up: AI, process automation and team know-how.', 'Zbudowane od podstaw: AI, automatyzacja procesów i wiedza zespołu.'),
                 ('Inevitable Zone', 'Founder', 'Developing leaders through positive psychology.', 'Rozwój liderów przez psychologię pozytywną.'),
-                ('creWise', 'Co-founder', 'Software lab: cloud, big data, AI/ML and RPA for fintech, e-commerce and medtech.', 'Software lab: chmura, big data, AI/ML i RPA dla fintechu, e-commerce i medtechu.')]
+                ('creWise', 'Co-founder', 'Launching a technology startup: a software lab for cloud, big data, AI/ML and RPA in fintech, e-commerce and medtech.', 'Uruchomienie startupu technologicznego: software lab od chmury, big data, AI/ML i RPA dla fintechu, e-commerce i medtechu.')]
     vcards = ''.join(f'<article class="card"><span class="tag">{b}</span><h3>{a}</h3><p>{L(c, d)}</p></article>' for a, b, c, d in ventures)
     names = ['Citibank', 'Standard Chartered', 'Commerzbank', 'ING', 'Santander', 'Emirates NBD', 'Piraeus Bank', 'BNP Paribas', 'mBank', 'Bank Pekao',
              'PKO Bank Polski', 'Crédit Agricole', 'Raiffeisen', 'CoreLogic', 'Cytiva', 'Skanska', 'Richter Gedeon', 'Sagicor Life']
