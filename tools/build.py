@@ -353,7 +353,7 @@ def page_home(articles):
 <section id="lead" class="band">
   <div class="wrap">
     <div class="founder">
-      <figure class="portrait"><img src="{pg.asset("img/adam-bugaj-portrait.jpg")}" alt="Adam Bugaj" width="760" height="1138" loading="lazy">
+      <figure class="portrait"><img src="{pg.asset("img/adam-bugaj-portrait.jpg")}" alt="Adam Bugaj" width="872" height="990" loading="lazy">
         <figcaption><b>Adam Bugaj</b><span>COO · co-CEO · Board Member</span></figcaption></figure>
       <div class="founder-body">
         <p class="eyebrow"><span class="num">03 — </span>{L("Who leads every engagement", "Kto prowadzi każde zlecenie")}</p>
